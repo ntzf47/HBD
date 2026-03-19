@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!Fernny</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="confetti-canvas"></canvas>
+
+    <div class="container">
+        <header class="hero">
+            <h1 class="fade-in">Happy Birthday!Fernny</h1>
+            <p class="subtitle fade-in-delay">Wishing you the most magical day ever!</p>
+        </header>
+
+        <section class="gallery">
+            <div class="glass-card photo-card fade-up">
+                <img src="image/0a3c1807-8d3e-4e84-9018-b9cfed0493f1.jpg" alt="Memories 1" onerror="this.src='https://placehold.co/600x800?text=Image+1'">
+                <div class="overlay"><span>Magic Moments</span></div>
+            </div>
+            <div class="glass-card photo-card fade-up" style="animation-delay: 0.2s;">
+                <img src="image/2d75fdaa-de79-487b-9d6f-d47420b7fb2e.jpg" alt="Memories 2" onerror="this.src='https://placehold.co/600x800?text=Image+2'">
+                <div class="overlay"><span>So Beautiful</span></div>
+            </div>
+            <div class="glass-card photo-card fade-up" style="animation-delay: 0.4s;">
+                <img src="image/7b1c6c32-f70d-4e61-9eba-6fd200a22c98.jpg" alt="Memories 3" onerror="this.src='https://placehold.co/600x800?text=Image+3'">
+                <div class="overlay"><span>Always Smiling</span></div>
+            </div>
+            <div class="glass-card photo-card fade-up" style="animation-delay: 0.6s;">
+                <img src="image/a6d58ad3-c4d3-4401-bfd3-e9493cba2767.jpg" alt="Memories 4" onerror="this.src='https://placehold.co/600x800?text=Image+4'">
+                <div class="overlay"><span>Looking Great</span></div>
+            </div>
+            <div class="glass-card photo-card fade-up" style="animation-delay: 0.8s;">
+                <img src="image/bb64a729-c5d4-4270-8678-ded34d9936df.jpg" alt="Memories 5" onerror="this.src='https://placehold.co/600x800?text=Image+5'">
+                <div class="overlay"><span>Shining Bright</span></div>
+            </div>
+        </section>
+
+        <footer class="message-section">
+            <div class="glass-card message-card fade-up" style="animation-delay: 1s;">
+                <h2>H.B.D. to Fernny 20/3/2026</h2>
+                <p>H.B.D> งับมีความสุขมากๆงับร่างกายแข็งแรง ไม่เจ็บป่วย มีเงินทองไหลมาเทมา ขอให้ได้ทุกสิ่งสมปราถนา ยิ้มได้ในทุกๆวันงับ ไม่มีเรื่องเครียด แล้วก็ขอให้ไม่มีเรื่องปวดหัวงับ</p>
+                <button id="surprise-btn" class="glow-button">Check Your Surprise!</button>
+            </div>
+        </footer>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-btn">&times;</span>
+            <h2>Enjoy your special day! 🎁</h2>
+            <p>You're truly one of a kind. Keep shining!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
